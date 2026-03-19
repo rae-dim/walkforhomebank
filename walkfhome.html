@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Walk for Home - Banking Details</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #E84848;
+            min-height: 100vh;
+            padding: 40px 20px;
+            color: #fff;
+        }
+
+        .container {
+            max-width: 550px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .logo {
+            margin-bottom: 30px;
+        }
+
+        .logo h1 {
+            color: #F7C948;
+            font-size: 2.8em;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            line-height: 1.1;
+        }
+
+        .logo h1 span {
+            display: block;
+        }
+
+        .tagline {
+            color: #FFF5E1;
+            font-size: 1.2em;
+            font-weight: 400;
+            margin-top: 5px;
+            font-style: italic;
+        }
+
+        .divider {
+            width: 80px;
+            height: 4px;
+            background-color: #F7C948;
+            margin: 30px auto;
+            border-radius: 2px;
+        }
+
+        .intro {
+            color: #FFF5E1;
+            font-size: 1.05em;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        .banking-card {
+            background-color: rgba(0, 0, 0, 0.15);
+            border-radius: 15px;
+            padding: 30px;
+            margin: 25px 0;
+        }
+
+        .banking-card h2 {
+            color: #F7C948;
+            font-size: 1.4em;
+            font-weight: 700;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .detail-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .detail-row:last-child {
+            border-bottom: none;
+        }
+
+        .detail-label {
+            color: #FFF5E1;
+            font-weight: 600;
+        }
+
+        .detail-value {
+            color: #fff;
+            font-weight: 400;
+        }
+
+        .reference-note {
+            background-color: #F7C948;
+            color: #333;
+            padding: 15px 20px;
+            border-radius: 10px;
+            margin: 25px 0;
+            font-weight: 600;
+        }
+
+        .reference-note span {
+            display: block;
+            font-weight: 800;
+            font-size: 1.1em;
+        }
+
+        .closing {
+            color: #FFF5E1;
+            font-size: 1em;
+            line-height: 1.6;
+            margin-top: 20px;
+        }
+
+        .route {
+            margin-top: 35px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .route span {
+            color: #fff;
+            font-weight: 800;
+            font-size: 1.3em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .route .dots {
+            color: #F7C948;
+            letter-spacing: 3px;
+        }
+
+        .footer {
+            margin-top: 40px;
+            color: #FFF5E1;
+            font-size: 0.9em;
+            opacity: 0.8;
+        }
+
+        @media (max-width: 500px) {
+            .logo h1 {
+                font-size: 2.2em;
+            }
+
+            .detail-row {
+                flex-direction: column;
+                text-align: left;
+                gap: 5px;
+            }
+
+            .route span {
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">
+            <h1>
+                <span>Walk for</span>
+                <span>Home</span>
+            </h1>
+            <p class="tagline">a walk of faith</p>
+        </div>
+
+        <div class="divider"></div>
+
+        <p class="intro">
+            Want to be part of this incredible journey? Your contribution helps us walk the distance and make a difference. Together, we can turn every step into hope.
+        </p>
+
+        <div class="banking-card">
+            <h2>Banking Details</h2>
+            
+            <div class="detail-row">
+                <span class="detail-label">Bank</span>
+                <span class="detail-value">xxx</span>
+            </div>
+            
+            <div class="detail-row">
+                <span class="detail-label">Account Number</span>
+                <span class="detail-value">xxxx</span>
+            </div>
+            
+            <div class="detail-row">
+                <span class="detail-label">Branch Code</span>
+                <span class="detail-value">xxxx</span>
+            </div>
+            
+            <div class="detail-row">
+                <span class="detail-label">Reference</span>
+                <span class="detail-value">Ubuntu WfH</span>
+            </div>
+        </div>
+
+        <div class="reference-note">
+            <span>Important:</span>
+            Please use "Ubuntu WfH" as your reference
+        </div>
+
+        <p class="closing">
+            Every contribution counts. Thank you for walking with us in spirit and supporting this mission of faith, hope, and Ubuntu.
+        </p>
+
+        <div class="route">
+            <span>Durban</span>
+            <span class="dots">• • •</span>
+            <span>Cape Town</span>
+        </div>
+
+        <p class="footer">
+            🙏 Thank you for your generosity
+        </p>
+    </div>
+</body>
+</html>
